@@ -14,9 +14,7 @@ Computer Information Technology student at BCIT (graduating December 2026), with
 A team web application that traces food products through the supply chain, from origin to the consumer.
 
 - **Built with:** Python, Flask, SQLite, MySQL, HTML, CSS
-- **My role:** [one line on what you built, e.g., designed the database and built the search feature]
-
-![Screenshot](./Food_Traceability_MexicanLTD/[screenshot-file].png)
+- **My role:** Led a team of 6 to get top 3 in the BCIT ISSP expo by digitizing paper-based kitchen workflows into an order management web app 
 
 [View the project and setup instructions](./Food_Traceability_MexicanLTD/)
 
